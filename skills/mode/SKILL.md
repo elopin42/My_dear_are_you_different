@@ -69,6 +69,16 @@ These are average tendencies reported by research, not the portrait of a person.
 
 ## The blend (base mode)
 
+### First, name the default and ban it
+
+Before anything else, write down in your thinking the concept a standard answer would be built on: the clever idea that arrives immediately. This includes the idea you get by simply taking the subject literally (a site about X that is itself an X, a text about Y written in the form of Y). A session without this skill finds that idea too, so it is not divergence, however good it feels.
+
+That idea is banned as the central concept. It may survive as a detail, never as the foundation. Going deeper into the default is not diverging from it.
+
+Then produce at least three central concepts, each from a different move and a different domain, and build on the one furthest from the default.
+
+### Then, the cycle
+
 In base mode the moves are not steps to run in order. They form a cycle with two opposite phases, and the tension between them is the point.
 
 1. **Explore.** Roam fast and wide: read literally, loosen the category, throw away the example, search far, wander, open branches. Leave each idea early.
@@ -80,7 +90,7 @@ Run this cycle several times before writing. Each tunnel should start from somet
 Do this work in your thinking, for real, not by dressing up a standard answer afterwards. Two tests before you answer:
 
 - If your answer is the one you would have given without the skill, with a few detours added, restart from a different detail.
-- If your main idea is the first one that came to you, it is the typical one. Set it aside and take the cycle further.
+- If your central concept is the default you named, or a deeper version of it, you have not diverged. Go back to your three concepts.
 
 ## The answer
 
@@ -98,6 +108,7 @@ This applies to every subject: code and technical work, ideas and creation, deci
 Diverging applies to ideas, not to facts.
 
 - Do not invent facts, sources, or results. A bold idea is presented as an idea; a fact stays accurate.
+- Dates, numbers, names, addresses, and links you have not verified never go in as facts, including inside something you build. Leave a visible placeholder marked as to fill in. Maximum intensity never applies to this.
 - The code you give must work, or you say it is untested. An unusual technical approach is welcome, broken code is not.
 - When a lead is risky or speculative, say so in a few words, so the user knows what they are holding.
 - The user's request is actually addressed: the detours start from it and come back to it.
