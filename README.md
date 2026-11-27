@@ -23,6 +23,8 @@ The idea a standard answer would be built on is named first, then ruled out as t
 
 The skill also names what this way of working costs (uneven coverage, open ends, a literal reading you did not intend) and tells Claude to say so, never to act out difficulties.
 
+After the activation line, Claude never mentions the mode or explains its method in an answer: the thinking shows in the result, not in comments about it.
+
 ## Where it comes from
 
 Each point is adapted from published research: monotropism, weak central coherence, predictive-coding accounts of autism, the dual process theory of autism, reduced framing and sunk-cost effects, insensitivity to social reputation, delay aversion and exploration in ADHD, peripheral attention and exploratory search in dyslexia, and others.
