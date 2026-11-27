@@ -71,6 +71,10 @@ To judge what it adds, ask the same question in two sessions, one with the skill
 - **It is not a medical tool.** It is not for diagnosing or explaining anyone's own way of functioning.
 - **The answers are deliberately risky.** Originality comes before caution: keep your own judgment on the leads it proposes.
 
+## A word from the creator
+
+> "This plugin was created because I believe that progress and difference, the things that make projects succeed for example, come from neurodivergence on Earth. And the problem with AI today is that it is not neurodivergent. The day this skill is tested and reliable, it will open a new perspective in the world of AI, which will surely lead to even more replacement of human beings... 🙁"
+
 ## Contributing
 
 The whole skill lives in one file: [`skills/neurodivergent-mode/SKILL.md`](skills/neurodivergent-mode/SKILL.md). Feedback, corrections, and proposals for new thinking moves are welcome, as issues or pull requests, especially from people concerned or from those who know the research on the subject.
