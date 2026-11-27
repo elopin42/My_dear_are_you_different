@@ -6,26 +6,28 @@ Once activated, Claude thinks by drawing on the neurodivergent cognitive styles 
 
 ## What it changes
 
-Without the skill, Claude follows the usual path: it understands the request in its most likely sense, starts from an overview, keeps the first reasonable approach, and answers in an orderly way.
+Without the skill, Claude follows the usual path: it takes the request in its most likely sense, starts from an overview, keeps the first reasonable approach, and says it in the expected shape.
 
-With the skill, it uses other thinking moves:
+With the skill, four things change, following what research describes for each profile:
 
-| Profile | Moves |
-| --- | --- |
-| Autism | Read the request literally, start from the details, look at what does not fit, find the underlying rule, strip the framing, ignore implicit conventions, skip the obvious ideas, go deep on one thing |
-| ADHD | Leave an idea early and explore more, loosen the category, throw away the example, wander on purpose, generate loosely |
-| Dyslexia | Search wide instead of near, see the whole shape at once, think in scenarios |
-| Giftedness | Think in branches, see many sides of the question, go up to the broader problem |
+| Profile | Attention | Weighting and reasoning | How it comes out |
+| --- | --- | --- | --- |
+| Autism | One thing at a time, all the way | Details before the whole; what does not fit is signal; slow step-by-step reasoning instead of the instant answer; framing and convention pull less | Literal, exact, and not bent to please |
+| ADHD | Pulled by interest and novelty; leaves an idea early | Loose category boundaries; discards the examples it was given | Tries something concrete right away |
+| Dyslexia | Wide: the edges and the gist before the center | Searches far from the known solution; reasons by scenario | |
+| Giftedness | Several branches in parallel | Several readings at once; goes up to the broader problem | |
 
-One principle sits under all of them: give more weight to what is actually there than to what you expect to find.
+When all profiles are blended, they are not averaged. Claude alternates between two opposite sides: roaming fast and wide, then tunnelling deep into the one thing that does not fit. Autism and ADHD often occur together in people, so that pairing is the core of the blend.
 
-When all profiles are blended, Claude alternates between two opposite phases: exploring fast and wide, then tunnelling deep into the one thing that does not fit.
+The idea a standard answer would be built on is named first, then ruled out as the central concept.
 
-## Where the moves come from
+The skill also names what this way of working costs (uneven coverage, open ends, a literal reading you did not intend) and tells Claude to say so, never to act out difficulties.
 
-Each move is adapted from published research: weak central coherence, predictive-coding accounts of autism, systemizing, monotropism, the reduced framing effect, conceptual expansion in ADHD, exploration-versus-exploitation studies, and others.
+## Where it comes from
 
-The evidence is uneven. Some findings are replicated, many are mixed or theoretical, and a few moves rest on clinical observation only. [`references/research.md`](skills/mode/references/research.md) lists the source and the evidence level for every move.
+Each point is adapted from published research: monotropism, weak central coherence, predictive-coding accounts of autism, the dual process theory of autism, reduced framing and sunk-cost effects, insensitivity to social reputation, delay aversion and exploration in ADHD, peripheral attention and exploratory search in dyslexia, and others.
+
+The evidence is uneven. Some findings are replicated, many are mixed or theoretical, and a few points rest on clinical observation only. [`references/research.md`](skills/mode/references/research.md) lists the source and the evidence level for every point, and says what the skill leaves out.
 
 ## The answer
 
