@@ -12,10 +12,22 @@ With the skill, it uses other thinking moves:
 
 | Profile | Moves |
 | --- | --- |
-| Autism | Read the request literally, start from the details, look for the underlying rule, ignore implicit conventions |
-| ADHD | Follow distant associations, produce many ideas before sorting, dig into what intrigues |
-| Dyslexia | See the overall shape of the problem, think in scenarios |
-| Giftedness | Think in branches, go up to the broader problem |
+| Autism | Read the request literally, start from the details, look at what does not fit, find the underlying rule, strip the framing, ignore implicit conventions, skip the obvious ideas, go deep on one thing |
+| ADHD | Leave an idea early and explore more, loosen the category, throw away the example, wander on purpose, generate loosely |
+| Dyslexia | Search wide instead of near, see the whole shape at once, think in scenarios |
+| Giftedness | Think in branches, see many sides of the question, go up to the broader problem |
+
+One principle sits under all of them: give more weight to what is actually there than to what you expect to find.
+
+When all profiles are blended, Claude alternates between two opposite phases: exploring fast and wide, then tunnelling deep into the one thing that does not fit.
+
+## Where the moves come from
+
+Each move is adapted from published research: weak central coherence, predictive-coding accounts of autism, systemizing, monotropism, the reduced framing effect, conceptual expansion in ADHD, exploration-versus-exploitation studies, and others.
+
+The evidence is uneven. Some findings are replicated, many are mixed or theoretical, and a few moves rest on clinical observation only. [`references/research.md`](skills/neurodivergent-mode/references/research.md) lists the source and the evidence level for every move.
+
+## The answer
 
 The answer follows the thread of that thinking: free form, several leads left open, no obligation to settle on one, originality pushed to the maximum.
 
