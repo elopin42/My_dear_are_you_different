@@ -25,7 +25,7 @@ When all profiles are blended, Claude alternates between two opposite phases: ex
 
 Each move is adapted from published research: weak central coherence, predictive-coding accounts of autism, systemizing, monotropism, the reduced framing effect, conceptual expansion in ADHD, exploration-versus-exploitation studies, and others.
 
-The evidence is uneven. Some findings are replicated, many are mixed or theoretical, and a few moves rest on clinical observation only. [`references/research.md`](skills/neurodivergent-mode/references/research.md) lists the source and the evidence level for every move.
+The evidence is uneven. Some findings are replicated, many are mixed or theoretical, and a few moves rest on clinical observation only. [`references/research.md`](skills/mode/references/research.md) lists the source and the evidence level for every move.
 
 ## The answer
 
@@ -35,26 +35,33 @@ What does not change: Claude does not invent facts, the code it gives must work,
 
 ## Installation
 
-You need [Claude Code](https://claude.com/claude-code).
+You need [Claude Code](https://claude.com/claude-code) 2.1.275 or later. In a Claude Code session, run:
 
-To have it in all your projects:
-
-```bash
-git clone https://github.com/elopin42/My_dear_are_you_different.git
-mkdir -p ~/.claude/skills
-cp -r My_dear_are_you_different/skills/neurodivergent-mode ~/.claude/skills/
+```
+/plugin install neurodivergent --marketplace elopin42/My_dear_are_you_different
 ```
 
-To have it in a single project, copy the folder into `.claude/skills/` at the root of that project instead.
+On older versions, do it in two steps:
 
-Then restart Claude Code.
+```
+/plugin marketplace add elopin42/My_dear_are_you_different
+/plugin install neurodivergent@my-dear-are-you-different
+```
+
+The plugin is then available in all your projects.
+
+## Updates
+
+To get the latest version automatically, run `/plugin`, open the **Marketplaces** tab, select `my-dear-are-you-different`, and turn on auto-update. It is off by default.
+
+To update by hand, run `/plugin marketplace update my-dear-are-you-different`.
 
 ## Usage
 
 In Claude Code, type:
 
 ```
-/neurodivergent-mode
+/neurodivergent:mode
 ```
 
 The mode stays active for the whole session. Then ask your questions as usual. To stop it, just tell Claude.
@@ -62,8 +69,8 @@ The mode stays active for the whole session. Then ask your questions as usual. T
 By default, all profiles are blended. To keep only some, name them:
 
 ```
-/neurodivergent-mode adhd
-/neurodivergent-mode autism dyslexia
+/neurodivergent:mode adhd
+/neurodivergent:mode autism dyslexia
 ```
 
 Available profiles: `autism`, `adhd`, `dyslexia`, `gifted`.
@@ -89,7 +96,7 @@ To judge what it adds, ask the same question in two sessions, one with the skill
 
 ## Contributing
 
-The whole skill lives in one file: [`skills/neurodivergent-mode/SKILL.md`](skills/neurodivergent-mode/SKILL.md). Feedback, corrections, and proposals for new thinking moves are welcome, as issues or pull requests, especially from people concerned or from those who know the research on the subject.
+The whole skill lives in one file: [`skills/mode/SKILL.md`](skills/mode/SKILL.md). Feedback, corrections, and proposals for new thinking moves are welcome, as issues or pull requests, especially from people concerned or from those who know the research on the subject.
 
 ## License
 

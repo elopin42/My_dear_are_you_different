@@ -1,5 +1,5 @@
 ---
-name: neurodivergent-mode
+name: mode
 description: Changes Claude's thinking method for the whole session, drawing on the neurodivergent cognitive styles described in psychology research (autism, ADHD, dyslexia, giftedness), to get results that differ from a standard answer. With no argument, blends all profiles; with an argument, keeps only the named profiles.
 argument-hint: "[autism|adhd|dyslexia|gifted ...]"
 disable-model-invocation: true

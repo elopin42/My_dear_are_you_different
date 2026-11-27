@@ -1,0 +1,10 @@
+{
+  "name": "neurodivergent",
+  "description": "Changes how Claude thinks, not how it writes: thinking moves drawn from research on neurodivergent cognition (autism, ADHD, dyslexia, giftedness).",
+  "author": {
+    "name": "ethan lopin"
+  },
+  "homepage": "https://github.com/elopin42/My_dear_are_you_different",
+  "repository": "https://github.com/elopin42/My_dear_are_you_different",
+  "license": "MIT"
+}

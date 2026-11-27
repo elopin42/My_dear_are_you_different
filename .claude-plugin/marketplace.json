@@ -1,0 +1,13 @@
+{
+  "name": "my-dear-are-you-different",
+  "owner": {
+    "name": "ethan lopin"
+  },
+  "plugins": [
+    {
+      "name": "neurodivergent",
+      "source": "./",
+      "description": "Changes how Claude thinks, not how it writes: thinking moves drawn from research on neurodivergent cognition."
+    }
+  ]
+}
