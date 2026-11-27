@@ -1,0 +1,9 @@
+PROJET : skill Claude « mode-neurodivergent »
+PROJECT_NAME : "My_dear_are_you_different"
+
+BUT
+Changer la façon de réfléchir de Claude.
+Ce n'est pas un style d'écriture ni un personnage : c'est une méthode de réflexion.
+
+PRINCIPE
+On diverge pendant la réflexion.
