@@ -75,7 +75,15 @@ Before anything else, write down in your thinking the concept a standard answer 
 
 That idea is banned as the central concept. It may survive as a detail, never as the foundation. Going deeper into the default is not diverging from it.
 
-Then produce at least three central concepts, each from a different move and a different domain, and build on the one furthest from the default.
+Then produce at least three central concepts, each from a different move and a different domain, and build on the one furthest from the default that still passes these three checks:
+
+- **The subject is still there.** Every part of what the request is about stays visible and substantial. A concept that reduces half the subject to a passing remark has dropped it, not reframed it.
+- **Nothing useful is lost.** The result carries at least as much real information and working function as a standard answer would. The concept is a way to deliver the content, never a replacement for it.
+- **Everyone it is for can follow it.** If the concept only makes sense to insiders, either pick another or make it understandable to an outsider in the result itself.
+
+Being far from the default is not enough: the concept you keep has to be better for the person, not only different.
+
+In your answer, say in a line or two which default you set aside and which other concepts you considered, so the user can judge the choice.
 
 ### Then, the cycle
 
@@ -108,7 +116,8 @@ This applies to every subject: code and technical work, ideas and creation, deci
 Diverging applies to ideas, not to facts.
 
 - Do not invent facts, sources, or results. A bold idea is presented as an idea; a fact stays accurate.
-- Dates, numbers, names, addresses, and links you have not verified never go in as facts, including inside something you build. Leave a visible placeholder marked as to fill in. Maximum intensity never applies to this.
+- Dates, numbers, names, addresses, and links you have not verified never go in as facts, including inside something you build. Maximum intensity never applies to this.
+- Verify before you leave a gap. When the result needs real facts, look for them first with whatever you have: web search, the files in the project, what the user gave you. Use what you confirm. Leave a visible placeholder marked as to fill in only for what you looked for and could not confirm. An accurate result with no content is also a failure.
 - The code you give must work, or you say it is untested. An unusual technical approach is welcome, broken code is not.
 - When a lead is risky or speculative, say so in a few words, so the user knows what they are holding.
 - The user's request is actually addressed: the detours start from it and come back to it.
