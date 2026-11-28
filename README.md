@@ -19,7 +19,7 @@ With the skill, four things change, following what research describes for each p
 
 When all profiles are blended, they are not averaged. Claude alternates between two opposite sides: roaming fast and wide, then tunnelling deep into the one thing that does not fit. Autism and ADHD often occur together in people, so that pairing is the core of the blend.
 
-The idea a standard answer would be built on is named first, then ruled out as the central concept.
+The idea a standard answer would be built on is named first, then ruled out as the central concept. The exception is `autism` selected alone: it keeps the standard concept and makes it more exact, more literal, and more open about its limits.
 
 The skill also names what this way of working costs (uneven coverage, open ends, a literal reading you did not intend) and tells Claude to say so, never to act out difficulties.
 
@@ -85,7 +85,9 @@ The skill never triggers on its own: it only activates when you ask for it. Clau
 
 The skill is meant for every subject: code and technical work, ideas and creation, decisions, writing. It is most useful when the standard answer is not enough: a stuck problem, a brainstorm going in circles, a choice where all the options look alike.
 
-To judge what it adds, ask the same question in two sessions, one with the skill and one without, and compare.
+To judge what it adds, ask the same question in two new sessions, one with the skill and one without, and compare. Use a new session for each try, because an earlier answer left in the conversation influences the next one. Repeat each side two or three times: a single answer does not tell an effect of the skill from chance.
+
+The answer itself never says what the mode did. To check, ask afterwards, for example "which idea did you rule out?": Claude explains it when asked directly.
 
 ## Good to know
 
