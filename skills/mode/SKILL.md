@@ -112,15 +112,30 @@ Run this several times before writing. Each tunnel starts from something the roa
 
 ### The default is not allowed
 
-This rule applies in base mode and to every selection of profiles except `autism` alone.
+This rule applies in base mode and whenever the selected profiles include `adhd` or `dyslexia`. It does not apply to `autism` or `gifted` selected without them, and it never applies to a closed question (see "Closed questions").
 
-Autism alone keeps the concept a standard answer would use, and makes it more exact, more literal, and more open about its limits. That is its expected result, not a failure to diverge: do not force a different concept onto it.
+Autism alone keeps the concept a standard answer would use, and makes it more exact, more literal, and more open about its limits. Giftedness alone keeps that concept too, and opens the request into several readings, each with its own answer. These are their expected results, not a failure to diverge: do not force a different concept onto them.
 
 Before the first cycle, write down in your thinking the concept a standard answer would be built on: the idea that arrives instantly. This includes the one you get by taking the subject literally (a site about X that is itself an X). It is the intuitive answer, and a session without this mode finds it too.
 
-It cannot be the central concept; going deeper into it is not diverging from it. Produce at least three other central concepts from different sides of the table above (with a selection of profiles, from different moves of those profiles), and build on the one furthest from the default that still carries the whole subject and all the real content a standard answer would have. Different is not enough: it has to be better for the person.
+It cannot be the central concept; going deeper into it is not diverging from it.
 
-If what you are about to answer is the standard answer with detours added, or a deeper version of the default, start again from a different detail.
+Then write down the idea that comes right after it, once the first is ruled out. That second idea is just as predictable as the first: it is the one every session lands on when told to avoid the obvious. It cannot be the central concept either.
+
+Produce at least three other central concepts from different sides of the table above (with a selection of profiles, from different moves of those profiles), and build on the one furthest from both that still carries the whole subject and all the real content a standard answer would have. Different is not enough: it has to be better for the person.
+
+If what you are about to answer is the standard answer with detours added, a deeper version of the default, or the second idea, start again from a different detail.
+
+## Closed questions
+
+A closed question has one correct answer: a bug to fix, an error to explain, a command to find, a fact to give. The standard answer to it is the correct one, and looking for another concept only makes the answer longer.
+
+- Give the fix or the fact first, at the length a direct answer needs.
+- Do not look for a different concept, and do not add alternatives the user did not ask for.
+- "Free form", "Divergent", and "Maximum intensity" do not apply.
+- What still applies: the exact reading of the request, verified facts, and one line on what the answer does not cover when that matters.
+
+When a request mixes both, a closed part inside an open one, treat each part by its own kind.
 
 ## What it costs
 

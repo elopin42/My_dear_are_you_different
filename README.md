@@ -19,7 +19,9 @@ With the skill, four things change, following what research describes for each p
 
 When all profiles are blended, they are not averaged. Claude alternates between two opposite sides: roaming fast and wide, then tunnelling deep into the one thing that does not fit. Autism and ADHD often occur together in people, so that pairing is the core of the blend.
 
-The idea a standard answer would be built on is named first, then ruled out as the central concept. The exception is `autism` selected alone: it keeps the standard concept and makes it more exact, more literal, and more open about its limits.
+The idea a standard answer would be built on is named first, then ruled out as the central concept. So is the idea that comes right after it, because every session lands on that one when told to avoid the obvious.
+
+Two cases keep the standard concept. `autism` and `gifted` selected without `adhd` or `dyslexia`: autism makes the answer more exact, more literal, and more open about its limits; giftedness opens the request into several readings. And closed questions, such as a bug to fix or a fact to give: Claude answers them directly and briefly, with the same care for facts.
 
 The skill also names what this way of working costs (uneven coverage, open ends, a literal reading you did not intend) and tells Claude to say so, never to act out difficulties.
 
