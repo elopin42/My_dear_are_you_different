@@ -95,6 +95,8 @@ The answer itself never says what the mode did. To check, ask afterwards, for ex
 
 It is a demo of what the plugin produces, not an official page of 42 Blockchain. Download the file and open it in a browser to see it.
 
+![The page: a 42 project subject shown in a PDF reader](examples/42blockchain-subject.png)
+
 ## Good to know
 
 - **It is not an imitation.** Claude does not play a neurodivergent person and does not claim to be one. It borrows ways of processing information, nothing else.
