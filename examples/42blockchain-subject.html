@@ -1,0 +1,378 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>42 Blockchain — Sujet d'adhésion</title>
+<meta name="description" content="42 Blockchain, la communauté blockchain des étudiants de 42, présentée comme un sujet : préambule, consignes, partie obligatoire, bonus, rendu.">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/aaaakshat/cm-web-fonts@latest/fonts.css">
+<style>
+  :root {
+    --desk: #525659;
+    --bar: #323639;
+    --bar-ink: #f1f3f4;
+    --paper: #ffffff;
+    --ink: #111111;
+    --soft: #4a4a4a;
+    --rule: #111111;
+    --link-in: #d22;   /* hyperref : liens internes */
+    --link-out: #0aa;  /* hyperref : liens externes */
+    --serif: "Computer Modern Serif", "Latin Modern Roman", "CMU Serif", "Libertinus Serif", "Iowan Old Style", Georgia, serif;
+    --mono: "Computer Modern Typewriter", "Latin Modern Mono", "CMU Typewriter Text", ui-monospace, "DejaVu Sans Mono", Menlo, monospace;
+  }
+  * { box-sizing: border-box; }
+  html { scroll-behavior: smooth; scroll-padding-top: 64px; }
+  body {
+    margin: 0;
+    background: var(--desk);
+    color: var(--ink);
+    font-family: var(--serif);
+    font-size: 18px;
+    line-height: 1.5;
+  }
+
+  /* ——— barre du lecteur ——— */
+  .bar {
+    position: sticky; top: 0; z-index: 10;
+    display: flex; align-items: center; gap: 16px;
+    height: 48px; padding: 0 16px;
+    background: var(--bar); color: var(--bar-ink);
+    font: 14px/1 system-ui, -apple-system, "Segoe UI", sans-serif;
+    box-shadow: 0 1px 4px rgba(0,0,0,.45);
+  }
+  .bar .file { white-space: nowrap; overflow: hidden; text-overflow: ellipsis; min-width: 0; flex: 1; }
+  .bar .pager { display: flex; align-items: center; gap: 6px; white-space: nowrap; }
+  .bar .pager b {
+    display: inline-block; min-width: 26px; padding: 5px 6px; text-align: center;
+    background: #191b1c; border-radius: 2px; font-weight: 400;
+    font-variant-numeric: tabular-nums;
+  }
+  .bar a.go {
+    color: var(--bar); background: var(--bar-ink);
+    padding: 8px 14px; border-radius: 3px; text-decoration: none; font-weight: 600;
+    white-space: nowrap;
+  }
+  .bar a.go:hover { background: #fff; }
+  .bar a.go:focus-visible, .page a:focus-visible, input:focus-visible { outline: 3px solid #ffb300; outline-offset: 2px; }
+
+  /* ——— feuilles ——— */
+  main { padding: 24px 12px 64px; }
+  .page {
+    position: relative;
+    width: 100%; max-width: 820px;
+    min-height: 1060px;
+    margin: 0 auto 20px;
+    padding: 96px 104px 110px;
+    background: var(--paper);
+    box-shadow: 0 2px 10px rgba(0,0,0,.5);
+  }
+  .page::after {
+    content: attr(data-n);
+    position: absolute; left: 0; right: 0; bottom: 44px;
+    text-align: center; font-size: 17px;
+  }
+  .page.cover::after { content: none; }
+
+  /* ——— couverture ——— */
+  .cover { display: flex; flex-direction: column; align-items: center; text-align: center; }
+  .cover .mark {
+    margin-top: 40px;
+    font-family: var(--mono); font-size: 15px; line-height: 1.15; white-space: pre; color: var(--ink);
+  }
+  .cover h1 { margin: 120px 0 0; font-size: 58px; line-height: 1.1; font-weight: 700; letter-spacing: -.01em; }
+  .cover .sub { margin: 14px 0 0; font-size: 26px; }
+  .cover .abstract { margin: 130px 0 0; max-width: 520px; font-size: 19px; font-style: italic; }
+  .cover .abstract span { font-style: normal; }
+  .cover .version { margin-top: 28px; font-size: 19px; font-style: italic; }
+  .cover .version span { font-style: normal; }
+
+  /* ——— titres ——— */
+  .chap { margin: 0 0 6px; font-size: 40px; line-height: 1.15; font-weight: 700; }
+  h2 { margin: 26px 0 48px; font-size: 44px; line-height: 1.12; font-weight: 700; }
+  h3 { margin: 40px 0 12px; font-size: 24px; font-weight: 700; }
+  p { margin: 0 0 16px; text-align: justify; hyphens: auto; }
+  ul { margin: 0 0 16px; padding-left: 28px; }
+  li { margin-bottom: 12px; }
+  code, .tt { font-family: var(--mono); font-size: .92em; }
+
+  /* liens à la hyperref : un cadre fin, rien d'autre */
+  .page a { color: inherit; text-decoration: none; padding: 0 2px; border: 1px solid var(--link-out); overflow-wrap: anywhere; }
+  .page a[href^="#"] { border-color: var(--link-in); }
+  .page a:hover { background: #f1f1f1; }
+
+  /* ——— sommaire ——— */
+  .toc { list-style: none; padding: 0; margin: 0; }
+  .toc li { display: flex; align-items: baseline; gap: 10px; margin: 0 0 22px; font-weight: 700; }
+  .toc li.sec { font-weight: 400; margin: -12px 0 14px 34px; }
+  .toc .num { min-width: 34px; }
+  .toc .dots { flex: 1; border-bottom: 2px dotted #777; transform: translateY(-5px); }
+  .toc li:not(.sec) .dots { border: 0; }
+
+  /* ——— citation ——— */
+  blockquote { margin: 26px 34px; font-style: italic; }
+  blockquote footer { margin-top: 8px; font-style: normal; font-size: 16px; color: var(--soft); text-align: right; }
+
+  /* ——— cartouche d'exercice ——— */
+  .ex { width: 100%; margin: 26px 0 16px; border: 1.5px solid var(--rule); border-collapse: collapse; font-size: 17px; }
+  .ex caption { caption-side: top; }
+  .ex th, .ex td { border: 1.5px solid var(--rule); padding: 9px 14px; text-align: left; vertical-align: top; font-weight: 400; }
+  .ex .head { text-align: center; font-size: 19px; }
+  .ex .head b { display: block; font-size: 21px; }
+  .ex .name { text-align: center; font-family: var(--mono); }
+  .ex td.k { width: 36%; white-space: nowrap; }
+
+  /* ——— journal des événements ——— */
+  .log { width: 100%; border-collapse: collapse; margin: 18px 0 20px; font-size: 16.5px; }
+  .log th { text-align: left; font-weight: 700; border-top: 2px solid var(--rule); border-bottom: 1px solid var(--rule); padding: 7px 10px 7px 0; }
+  .log td { padding: 12px 10px 12px 0; vertical-align: top; border-bottom: 1px solid #bbb; }
+  .log tr:last-child td { border-bottom: 2px solid var(--rule); }
+  .log td:last-child, .log th:last-child { padding-right: 0; }
+  .log .t { font-weight: 700; }
+
+  .note {
+    margin: 22px 0; padding: 12px 16px;
+    border: 1.5px solid var(--rule); font-size: 16.5px;
+  }
+  .note b { font-variant: small-caps; letter-spacing: .03em; }
+
+  /* ——— barème ——— */
+  .scale { border: 1.5px solid var(--rule); margin: 22px 0 0; }
+  .scale label {
+    display: grid; grid-template-columns: 26px 1fr auto; gap: 12px; align-items: start;
+    padding: 12px 16px; border-bottom: 1px solid #bbb; cursor: pointer;
+  }
+  .scale label:hover { background: #f6f6f6; }
+  .scale input { width: 19px; height: 19px; margin: 4px 0 0; accent-color: #111; }
+  .scale .pts { font-family: var(--mono); font-size: 15px; white-space: nowrap; padding-top: 3px; }
+  .scale .bonus { border-top: 1.5px solid var(--rule); }
+  .grade {
+    display: flex; flex-wrap: wrap; align-items: baseline; gap: 6px 20px;
+    padding: 16px; border-top: 1.5px solid var(--rule);
+  }
+  .grade .n { font-family: var(--mono); font-size: 34px; font-weight: 700; font-variant-numeric: tabular-nums; }
+  .grade .v { flex: 1; min-width: 220px; }
+  .links { list-style: none; padding: 0; margin: 18px 0 0; }
+  .links li { display: grid; grid-template-columns: 150px 1fr; gap: 10px; margin-bottom: 10px; }
+  .links .k { font-variant: small-caps; letter-spacing: .03em; }
+  .join { margin: 30px 0 0; text-align: center; font-size: 22px; }
+  .join a { padding: 6px 14px; border-width: 1.5px; font-weight: 700; }
+
+  @media (max-width: 760px) {
+    body { font-size: 16.5px; }
+    main { padding: 10px 0 40px; }
+    .page { min-height: 0; padding: 48px 22px 84px; margin-bottom: 10px; }
+    .page::after { bottom: 28px; }
+    .cover { min-height: 88vh; }
+    .cover h1 { margin-top: 64px; font-size: 40px; }
+    .cover .sub { font-size: 21px; }
+    .cover .abstract { margin-top: 64px; }
+    .chap { font-size: 28px; }
+    h2 { font-size: 31px; margin-bottom: 30px; }
+    p { text-align: left; }
+    blockquote { margin: 22px 10px; }
+    .ex td.k { white-space: normal; width: 40%; }
+    .log thead { display: none; }
+    .log tr { display: block; padding: 12px 0; border-bottom: 1px solid #bbb; }
+    .log td { display: block; padding: 2px 0; border: 0; }
+    .log tr:last-child td { border: 0; }
+    .links li { grid-template-columns: 1fr; gap: 0; }
+    .bar .pager span.lbl { display: none; }
+  }
+  @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
+  @media print {
+    .bar { display: none; }
+    body { background: #fff; }
+    main { padding: 0; }
+    .page { box-shadow: none; margin: 0; page-break-after: always; }
+  }
+</style>
+</head>
+<body>
+
+<header class="bar">
+  <span class="file">42blockchain.fr.subject.pdf</span>
+  <span class="pager" aria-live="polite"><span class="lbl">Page</span> <b id="cur">1</b> / <span id="tot">6</span></span>
+  <a class="go" href="#rendu">Rejoindre</a>
+</header>
+
+<main>
+
+  <!-- 1 — couverture -->
+  <section class="page cover" id="p1" data-n="1">
+    <div class="mark" aria-hidden="true">+----+    +----+    +----+
+| 42 |----| 42 |----| 42 |
++----+    +----+    +----+</div>
+    <h1>42 Blockchain</h1>
+    <p class="sub">Sujet d'adhésion</p>
+    <p class="abstract"><span>Résumé :</span> Ce document décrit ce que fait la communauté blockchain des étudiants de 42, et ce qu'il faut rendre pour en faire partie. Il n'y a rien à rendre.</p>
+    <p class="version"><span>Version :</span> 6</p>
+  </section>
+
+  <!-- 2 — sommaire -->
+  <section class="page" id="p2" data-n="2">
+    <h2 style="margin-top:0">Table des matières</h2>
+    <ol class="toc">
+      <li><span class="num">I</span><a href="#preambule">Préambule</a><span class="dots"></span><span>3</span></li>
+      <li><span class="num">II</span><a href="#consignes">Consignes générales</a><span class="dots"></span><span>3</span></li>
+      <li><span class="num">III</span><a href="#obligatoire">Partie obligatoire</a><span class="dots"></span><span>4</span></li>
+      <li class="sec"><span class="num">III.1</span><a href="#ex00">Exercice 00 : start-here</a><span class="dots"></span><span>4</span></li>
+      <li class="sec"><span class="num">III.2</span><a href="#ex01">Exercice 01 : Ethereum_Bootcamp</a><span class="dots"></span><span>4</span></li>
+      <li class="sec"><span class="num">III.3</span><a href="#ex02">Exercice 02 : outillage</a><span class="dots"></span><span>4</span></li>
+      <li><span class="num">IV</span><a href="#bonus">Partie bonus</a><span class="dots"></span><span>5</span></li>
+      <li><span class="num">V</span><a href="#rendu">Rendu et peer-évaluation</a><span class="dots"></span><span>6</span></li>
+    </ol>
+  </section>
+
+  <!-- 3 — préambule + consignes -->
+  <section class="page" id="p3" data-n="3">
+    <p class="chap" id="preambule">Chapitre I</p>
+    <h2>Préambule</h2>
+    <blockquote>
+      « We've started in 2018 with the goal of adding blockchain project in 42 holly graph and helping peers meet and share their passion. »
+      <footer>— section <span class="tt">Genesis</span> du dépôt <a href="https://github.com/42-Blockchain/start-here" rel="noopener">start-here</a>, orthographe d'origine</footer>
+    </blockquote>
+    <p>Deux buts, donc, écrits dès le départ : faire entrer un projet blockchain dans le <i>holy graph</i> de 42, et permettre à ceux que le sujet passionne de se trouver. Le même texte ajoute : « We are looking for new minds and fresh energy to help grow the blockchain community of 42. »</p>
+    <p>Sur ses pages d'événements, la communauté se présente comme « World's Largest Blockchain Student's Union ». C'est sa propre formule ; ce document la cite sans l'avoir mesurée.</p>
+
+    <p class="chap" id="consignes" style="margin-top:64px">Chapitre II</p>
+    <h2>Consignes générales</h2>
+    <ul>
+      <li>Aucun niveau n'est supposé. Le premier dépôt s'adresse, selon ses propres mots, à « those who are getting started in the space ».</li>
+      <li>Ce sujet ne contient pas de Makefile.</li>
+      <li>La Norme ne s'applique pas à Solidity.</li>
+      <li>Ne communiquez jamais votre phrase de récupération. Ni à un pair, ni à un évaluateur, ni à ce document.</li>
+      <li>Les exercices peuvent être faits dans n'importe quel ordre, ou pas du tout.</li>
+    </ul>
+  </section>
+
+  <!-- 4 — partie obligatoire -->
+  <section class="page" id="p4" data-n="4">
+    <p class="chap" id="obligatoire">Chapitre III</p>
+    <h2>Partie obligatoire</h2>
+    <p>Elle n'est pas obligatoire. Ce sont les quatre dépôts publics de l'organisation <a href="https://github.com/42-Blockchain" rel="noopener">github.com/42-Blockchain</a>, rangés par ordre de lecture.</p>
+
+    <table class="ex" id="ex00">
+      <tr><th class="head" colspan="2"><b>Exercice : 00</b></th></tr>
+      <tr><td class="name" colspan="2">start-here</td></tr>
+      <tr><td class="k">Dossier de rendu :</td><td><a href="https://github.com/42-Blockchain/start-here" rel="noopener">42-Blockchain/start-here</a></td></tr>
+      <tr><td class="k">Contenu :</td><td>Solidity, YouTube, Newsletters, Twitter</td></tr>
+      <tr><td class="k">Fonctions interdites :</td><td>Aucune</td></tr>
+    </table>
+    <p>« Start-here resource list for people falling in the crypto rabbit-hole. » Une liste de lecture tenue collectivement. Vous pouvez y ajouter une ligne.</p>
+
+    <table class="ex" id="ex01">
+      <tr><th class="head" colspan="2"><b>Exercice : 01</b></th></tr>
+      <tr><td class="name" colspan="2">Ethereum_Bootcamp</td></tr>
+      <tr><td class="k">Dossier de rendu :</td><td><a href="https://github.com/42-Blockchain/Ethereum_Bootcamp" rel="noopener">42-Blockchain/Ethereum_Bootcamp</a></td></tr>
+      <tr><td class="k">Public :</td><td>Étudiants de 42</td></tr>
+      <tr><td class="k">Fonctions interdites :</td><td>Aucune</td></tr>
+    </table>
+    <p>« Ethereum bootcamp initiation. The purpose of this bootcamp is to provide to 42 students basics blockchain concepts. » C'est la porte d'entrée pour qui n'a jamais écrit une ligne pour une chaîne.</p>
+
+    <table class="ex" id="ex02">
+      <tr><th class="head" colspan="2"><b>Exercice : 02</b></th></tr>
+      <tr><td class="name" colspan="2">outillage</td></tr>
+      <tr><td class="k">Dossiers de rendu :</td><td><a href="https://github.com/42-Blockchain/docker-ethereum" rel="noopener">docker-ethereum</a>, <a href="https://github.com/42-Blockchain/ethereum-developer-tools-list" rel="noopener">ethereum-developer-tools-list</a></td></tr>
+      <tr><td class="k">Nature :</td><td>Deux forks (Kunstmaan, Consensys)</td></tr>
+    </table>
+    <p>Des images Docker avec Ethereum déjà installé, et un guide des outils et plateformes pour développer sur Ethereum.</p>
+
+    <p>La communauté tient aussi une plateforme d'e-learning : <a href="https://elearning-42bc.xyz" rel="noopener">elearning-42bc.xyz</a>.</p>
+  </section>
+
+  <!-- 5 — bonus -->
+  <section class="page" id="p5" data-n="5">
+    <p class="chap" id="bonus">Chapitre IV</p>
+    <h2>Partie bonus</h2>
+    <p>Les bonus sont ce qui se passe hors du dépôt : des gens dans une salle. Trois événements publiés sur Luma, tous passés à la date de cette version.</p>
+
+    <table class="log">
+      <thead><tr><th>Événement</th><th>Lieu</th><th>Objet</th></tr></thead>
+      <tbody>
+        <tr>
+          <td><span class="t">Exploring Cybersecurity in Web3 with Ledger x 42Blockchain</span><br><a href="https://luma.com/rnks7cki" rel="noopener">luma.com/rnks7cki</a></td>
+          <td>Ledger HQ, 106 rue du Temple, Paris 3<sup>e</sup><br>18h00 – 21h30</td>
+          <td>Atelier de cybersécurité blockchain animé par un expert du Ledger Donjon.</td>
+        </tr>
+        <tr>
+          <td><span class="t">Road to HackMeridian : live workshop kick-off with 42BLOCKCHAIN</span><br><a href="https://luma.com/ag4d8lf5" rel="noopener">luma.com/ag4d8lf5</a></td>
+          <td>En ligne<br>gratuit, ouvert à tous</td>
+          <td>Construire sur Stellar et préparer le hackathon HackMeridian.</td>
+        </tr>
+        <tr>
+          <td><span class="t">Web3 Builders Happy Hour Meetup</span><br><a href="https://lu.ma/42E_PBWS_HappyHour" rel="noopener">lu.ma/42E_PBWS_HappyHour</a></td>
+          <td>Entrée sur approbation</td>
+          <td>Organisé par 42 Entrepreneurs, en partenariat avec 42Blockchain.</td>
+        </tr>
+      </tbody>
+    </table>
+
+    <div class="note">
+      <b>Dates.</b> Les pages Luma consultées n'affichent pas le jour de ces événements ; il n'est donc pas reporté ici.
+    </div>
+    <div class="note">
+      <b>Prochain événement.</b> Aucun n'a pu être confirmé au moment d'écrire cette page. Il sera annoncé sur le <a href="https://discord.gg/2NKXT7X8pe" rel="noopener">Discord</a> avant d'apparaître ailleurs.
+    </div>
+  </section>
+
+  <!-- 6 — rendu -->
+  <section class="page" id="p6" data-n="6">
+    <p class="chap" id="rendu">Chapitre V</p>
+    <h2>Rendu et peer-évaluation</h2>
+    <p>Rendez votre travail en entrant sur le Discord. Le barème ci-dessous est rempli par vous-même ; la note ne conditionne rien.</p>
+
+    <div class="scale" id="scale">
+      <label><input type="checkbox" data-p="20"><span>J'ai ouvert <span class="tt">start-here</span>.</span><span class="pts">20</span></label>
+      <label><input type="checkbox" data-p="20"><span>Je sais ce qu'est une transaction, ou je veux le savoir.</span><span class="pts">20</span></label>
+      <label><input type="checkbox" data-p="20"><span>J'ai déjà déployé un contrat, testnet compris.</span><span class="pts">20</span></label>
+      <label><input type="checkbox" data-p="20"><span>Je suis déjà venu à un événement.</span><span class="pts">20</span></label>
+      <label><input type="checkbox" data-p="20"><span>Je n'ai jamais communiqué ma phrase de récupération.</span><span class="pts">20</span></label>
+      <label class="bonus"><input type="checkbox" data-p="25"><span>Bonus — j'ai une idée de projet blockchain pour le <i>holy graph</i>.</span><span class="pts">+25</span></label>
+      <div class="grade" aria-live="polite">
+        <span class="n"><span id="score">0</span>/100</span>
+        <span class="v" id="verdict">Validé. Le dépôt <span class="tt">start-here</span> a été écrit pour une note de 0.</span>
+      </div>
+    </div>
+
+    <p class="join"><a href="https://discord.gg/2NKXT7X8pe" rel="noopener">Entrer sur le Discord</a></p>
+
+    <h3>Autres dossiers de rendu</h3>
+    <ul class="links">
+      <li><span class="k">Site</span><span><a href="https://42blockchain.com" rel="noopener">42blockchain.com</a></span></li>
+      <li><span class="k">GitHub</span><span><a href="https://github.com/42-Blockchain" rel="noopener">github.com/42-Blockchain</a></span></li>
+      <li><span class="k">X</span><span><a href="https://x.com/42blockchain_" rel="noopener">x.com/42blockchain_</a></span></li>
+      <li><span class="k">E-learning</span><span><a href="https://elearning-42bc.xyz" rel="noopener">elearning-42bc.xyz</a></span></li>
+    </ul>
+  </section>
+
+</main>
+
+<script>
+  // numéro de page dans la barre
+  const pages = [...document.querySelectorAll('.page')];
+  const cur = document.getElementById('cur');
+  document.getElementById('tot').textContent = pages.length;
+  const io = new IntersectionObserver(entries => {
+    for (const e of entries) if (e.isIntersecting) cur.textContent = e.target.dataset.n;
+  }, { rootMargin: '-45% 0px -50% 0px' });
+  pages.forEach(p => io.observe(p));
+
+  // barème
+  const boxes = [...document.querySelectorAll('#scale input')];
+  const score = document.getElementById('score');
+  const verdict = document.getElementById('verdict');
+  function grade() {
+    const n = boxes.reduce((s, b) => s + (b.checked ? +b.dataset.p : 0), 0);
+    score.textContent = n;
+    verdict.innerHTML =
+      n === 0   ? 'Validé. Le dépôt <span class="tt">start-here</span> a été écrit pour une note de 0.' :
+      n < 60    ? 'Validé. Le bootcamp couvre ce qui manque.' :
+      n < 100   ? 'Validé. Vous pouvez déjà répondre aux questions des autres.' :
+      n === 100 ? 'Validé. Il reste le bonus.' :
+                  'Validé, bonus compris. Apportez l\'idée : c\'est le but écrit en 2018.';
+  }
+  boxes.forEach(b => b.addEventListener('change', grade));
+  grade();
+</script>
+</body>
+</html>

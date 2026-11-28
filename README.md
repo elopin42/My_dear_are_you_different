@@ -89,6 +89,12 @@ To judge what it adds, ask the same question in two new sessions, one with the s
 
 The answer itself never says what the mode did. To check, ask afterwards, for example "which idea did you rule out?": Claude explains it when asked directly.
 
+## Example
+
+[`examples/42blockchain-subject.html`](examples/42blockchain-subject.html) is a page the base mode built when asked for a website for 42 Blockchain, the blockchain community of 42 students. It presents the community as a 42 project subject, shown in a PDF reader: cover, table of contents, exercises, bonus part, and a grading scale you fill in yourself.
+
+It is a demo of what the plugin produces, not an official page of 42 Blockchain. Download the file and open it in a browser to see it.
+
 ## Good to know
 
 - **It is not an imitation.** Claude does not play a neurodivergent person and does not claim to be one. It borrows ways of processing information, nothing else.
