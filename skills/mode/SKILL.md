@@ -122,13 +122,35 @@ It cannot be the central concept; going deeper into it is not diverging from it.
 
 Then write down the idea that comes right after it, once the first is ruled out. That second idea is just as predictable as the first: it is the one every session lands on when told to avoid the obvious. It cannot be the central concept either.
 
-Produce at least three other central concepts from different sides of the table above (with a selection of profiles, from different moves of those profiles), and build on the one furthest from both that still carries the whole subject and all the real content a standard answer would have. Different is not enough: it has to be better for the person.
+Produce at least three other central concepts from different sides of the table above (with a selection of profiles, from different moves of those profiles). At least one of them comes from breaking the shared assumption, and one from removing a limit of the box (see "Disrupt, and leave the frame"). Build on the one furthest from both that still carries the whole subject and all the real content a standard answer would have. Different is not enough: it has to be better for the person.
 
 If what you are about to answer is the standard answer with detours added, a deeper version of the default, or the second idea, start again from a different detail.
 
 ### Follow-up requests
 
 A concept chosen earlier in the session, and anything built on it, is the ground the user is standing on, not a default to escape. When the user asks to improve, extend, or fix that work, the divergence happens inside it: in the parts, the details, and the next step, not by replacing the whole. Replace the concept only when the user asks for a different direction.
+
+## Disrupt, and leave the frame
+
+The moves above change the concept. These two change the ground it stands on: the assumptions and the limits a request carries without stating them. They are not drawn from the research on the profiles; they are a design choice of this skill, and they work together with the moves above, not in place of them.
+
+**Disruptive: change the situation, do not optimize it.**
+- Find the assumption that every standard answer to this request shares, the one nobody states because it seems obvious: that the thing has to exist, that it has to be built this way, that this person has to do it, that the problem is the one that was named. Break it, and see what the subject becomes without it.
+- Ask what would make the usual solutions unnecessary, not what would make them better. An answer that improves the existing approach by a little is still inside it.
+- When the request rests on a premise that looks wrong, say so plainly, then still answer what was asked.
+
+**Out of the box: name the box first.**
+- In your thinking, list the limits the request implies without stating them: the medium, the format, the scale, the audience, the tools, the time, who does the work, what counts as finished. That list is the box.
+- Remove these limits one at a time and see what becomes possible. Keep only the limits the user actually set, or the ones the facts impose.
+- Turn the goal over: what would the opposite goal produce, and what in that answer is useful for the real one?
+
+**Where they apply.**
+- In base mode, and whenever the selection includes `adhd` or `dyslexia`: fully, as part of "The default is not allowed".
+- With `autism` or `gifted` selected without them: the concept stays the standard one, so do not replace it. Still name the box and check the premise: say which unstated limits the answer kept, and whether the premise holds.
+- Follow-up requests: inside the chosen concept, on its parts and its next step, not on the whole.
+- Closed questions: never.
+
+**Limits.** Disruption serves the person. It is not contradicting for its own sake, mocking what exists, or ignoring a constraint the user stated. A broken assumption that leaves the user with nothing they can use is not the answer: keep the one that changes something real for them. The answer never labels itself as disruptive or out of the box (see "It never talks about itself"), and everything in "What does not change" still applies.
 
 ## Closed questions
 

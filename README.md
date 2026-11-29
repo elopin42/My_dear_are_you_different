@@ -21,6 +21,13 @@ When all profiles are blended, they are not averaged. Claude alternates between 
 
 The idea a standard answer would be built on is named first, then ruled out as the central concept. So is the idea that comes right after it, because every session lands on that one when told to avoid the obvious.
 
+Two more rules change the ground the answer stands on. They are a design choice of the skill, not drawn from the research:
+
+- **Be disruptive.** Find the assumption that every standard answer shares without saying it (that the thing has to exist, has to be built this way, that the problem is the one named), break it, and look for what would make the usual solutions unnecessary rather than slightly better. A premise that looks wrong is said plainly, and the question is still answered.
+- **Think out of the box.** List the limits the request implies but does not state (medium, format, scale, audience, tools, time, who does the work), remove them one at a time, and keep only those you actually set or the facts impose. Then turn the goal over and see what the opposite goal teaches.
+
+Disruption has to serve you: no contradicting for its own sake, and a constraint you stated is never dropped.
+
 Two cases keep the standard concept. `autism` and `gifted` selected without `adhd` or `dyslexia`: autism makes the answer more exact, more literal, and more open about its limits; giftedness opens the request into several readings. And closed questions, such as a bug to fix or a fact to give: Claude answers them directly and briefly, with the same care for facts.
 
 The skill also names what this way of working costs (uneven coverage, open ends, a literal reading you did not intend) and tells Claude to say so, never to act out difficulties.

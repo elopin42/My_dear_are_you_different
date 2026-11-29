@@ -73,6 +73,8 @@ Giftedness is not consistently classed as a form of neurodivergence, and its def
 | Autism and ADHD as the core pairing | Meta-analyses of ADHD in autistic people: pooled current prevalence around 38%, with estimates from 22% (community samples) to much higher in clinics | Replicated that co-occurrence is common; the exact rate varies widely. |
 | Alternating between roaming and tunnelling | Design choice of this skill | No direct research. |
 | Banning the default concept | Design choice, loosely based on Best et al., 2015 and the deliberate-reasoning studies | No direct research. |
+| Disrupting: breaking the assumption every standard answer shares, making usual solutions unnecessary | Design choice of this skill, asked for by its creator | No direct research; not drawn from any profile. |
+| Out of the box: naming the unstated limits of the request and removing them, turning the goal over | Design choice of this skill, asked for by its creator. The "box" wording echoes White, 2020, but that study is about ADHD and creativity tasks, not this procedure | No direct research; not drawn from any profile. |
 
 ## Sources
 

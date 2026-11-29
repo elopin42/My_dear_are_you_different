@@ -57,9 +57,12 @@ def reminder(args, root):
     else:
         profiles = "Active profiles: all four, blended (base mode)."
     ban = (
-        "The rule against the default concept applies."
+        "The rule against the default concept applies, with its disruptive and "
+        "out-of-the-box moves: break the assumption every standard answer shares, "
+        "and name then remove the unstated limits of the request."
         if not named or {"adhd", "dyslexia"} & set(named)
-        else "The rule against the default concept does not apply to this selection."
+        else "The rule against the default concept does not apply to this selection; "
+        "still name the unstated limits the answer keeps and check the premise."
     )
     return (
         "Neurodivergent mode is active in this session, started with "
