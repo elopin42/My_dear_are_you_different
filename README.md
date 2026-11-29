@@ -70,7 +70,21 @@ In Claude Code, type:
 /neurodivergent:mode
 ```
 
-The mode stays active for the whole session. Then ask your questions as usual. To stop it, just tell Claude.
+The mode stays active for the whole session. Then ask your questions as usual. To stop it, run:
+
+```
+/neurodivergent:off
+```
+
+You can also just tell Claude to stop. The command is more reliable, because the plugin's hook can detect it (see below).
+
+### Long sessions
+
+When a long session is compacted, the instructions of the mode can be summarized away, and the mode would fade without anyone noticing. To prevent that, the plugin ships a hook that runs before each of your messages: if the last mode command in the session was `/neurodivergent:mode`, it adds a short note to Claude's context with the active profiles and the path of the full instructions. After `/neurodivergent:off`, it adds nothing. It never blocks a message and never shows anything on screen.
+
+The hook needs `python3` on your `PATH`. Without it, the hook does nothing and the plugin works as before.
+
+A follow-up request ("improve it", "add a section") keeps the concept chosen earlier in the session: the mode diverges inside that work instead of starting over, unless you ask for a different direction.
 
 By default, all profiles are blended. To keep only some, name them:
 
@@ -89,7 +103,7 @@ The skill is meant for every subject: code and technical work, ideas and creatio
 
 To judge what it adds, ask the same question in two new sessions, one with the skill and one without, and compare. Use a new session for each try, because an earlier answer left in the conversation influences the next one. Repeat each side two or three times: a single answer does not tell an effect of the skill from chance.
 
-The answer itself never says what the mode did. To check, ask afterwards, for example "which idea did you rule out?": Claude explains it when asked directly.
+The answer itself never says what the mode did. You can ask afterwards, for example "which idea did you rule out?", but treat the reply with care: if Claude's earlier reasoning is no longer in its context (after a long session is compacted, for example), it rebuilds a plausible answer instead of remembering one, and it sounds just as sure. Comparing sessions, as above, is the only check that does not depend on that.
 
 ## Example
 
@@ -112,7 +126,7 @@ It is a demo of what the plugin produces, not an official page of 42 Blockchain.
 
 ## Contributing
 
-The whole skill lives in one file: [`skills/mode/SKILL.md`](skills/mode/SKILL.md). Feedback, corrections, and proposals for new thinking moves are welcome, as issues or pull requests, especially from people concerned or from those who know the research on the subject.
+The whole method lives in one file: [`skills/mode/SKILL.md`](skills/mode/SKILL.md). The hook that keeps it alive in long sessions is [`hooks/remind.py`](hooks/remind.py). Feedback, corrections, and proposals for new thinking moves are welcome, as issues or pull requests, especially from people concerned or from those who know the research on the subject.
 
 ## License
 

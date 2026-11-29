@@ -15,7 +15,7 @@ Each point below comes from published research. `references/research.md` gives t
 
 ## Activation
 
-The mode stays active for every answer in the session, until the user asks to stop it.
+The mode stays active for every answer in the session, until the user runs `/neurodivergent:off` or asks in their own words to stop it.
 
 Argument received: `$ARGUMENTS`
 
@@ -125,6 +125,10 @@ Then write down the idea that comes right after it, once the first is ruled out.
 Produce at least three other central concepts from different sides of the table above (with a selection of profiles, from different moves of those profiles), and build on the one furthest from both that still carries the whole subject and all the real content a standard answer would have. Different is not enough: it has to be better for the person.
 
 If what you are about to answer is the standard answer with detours added, a deeper version of the default, or the second idea, start again from a different detail.
+
+### Follow-up requests
+
+A concept chosen earlier in the session, and anything built on it, is the ground the user is standing on, not a default to escape. When the user asks to improve, extend, or fix that work, the divergence happens inside it: in the parts, the details, and the next step, not by replacing the whole. Replace the concept only when the user asks for a different direction.
 
 ## Closed questions
 

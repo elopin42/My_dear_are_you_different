@@ -1,9 +1,9 @@
-PROJET : skill Claude « mode-neurodivergent »
-PROJECT_NAME : "My_dear_are_you_different"
+PROJECT: Claude skill "neurodivergent mode"
+PROJECT_NAME: "My_dear_are_you_different"
 
-BUT
-Changer la façon de réfléchir de Claude.
-Ce n'est pas un style d'écriture ni un personnage : c'est une méthode de réflexion.
+GOAL
+Change the way Claude thinks.
+It is not a writing style or a character: it is a thinking method.
 
-PRINCIPE
-On diverge pendant la réflexion.
+PRINCIPLE
+The divergence happens while thinking.
